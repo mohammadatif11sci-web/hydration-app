@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "278084192890",
+    "project_id": "hydration-app-5fbf2",
+    "storage_bucket": "hydration-app-5fbf2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:278084192890:android:536e09d9c9e45fa94609c3",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZOs1Ee9SYthkUT1faPYvK1rfgspvWTe8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
